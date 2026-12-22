@@ -62,7 +62,7 @@ export function MobileNav() {
       <button
         ref={buttonRef}
         type="button"
-        className={`inline-flex h-10 w-10 items-center justify-center rounded-md border transition-colors ${
+        className={`btn-motion inline-flex h-10 w-10 items-center justify-center rounded-md border ${
           open
             ? "border-accent text-accent"
             : "border-border text-foreground hover:border-accent hover:text-accent"

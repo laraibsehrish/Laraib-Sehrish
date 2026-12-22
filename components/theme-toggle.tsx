@@ -60,14 +60,14 @@ export function ThemeToggle() {
   return (
     <button
       type="button"
-      className="inline-flex h-10 w-10 items-center justify-center rounded-md border border-border text-foreground transition-colors hover:border-accent hover:text-accent"
+      className="btn-motion inline-flex h-10 w-10 items-center justify-center rounded-md border border-border text-foreground hover:border-accent hover:text-accent"
       onClick={() => applyTheme(currentTheme() === "dark" ? "light" : "dark")}
       aria-label="Toggle color theme"
     >
-      <span className="dark:hidden">
+      <span className="theme-icon dark:hidden">
         <MoonIcon />
       </span>
-      <span className="hidden dark:inline">
+      <span className="theme-icon hidden dark:inline">
         <SunIcon />
       </span>
     </button>

@@ -7,7 +7,7 @@ function StackList({ items }: { items: readonly string[] }) {
       {items.map((item) => (
         <li
           key={item}
-          className="rounded-md border border-border px-3 py-1 text-xs tracking-wide text-muted uppercase"
+          className="chip-pop chip-motion rounded-md border border-border px-3 py-1 text-xs tracking-wide text-muted uppercase hover:border-accent hover:text-accent"
         >
           {item}
         </li>
@@ -21,7 +21,7 @@ export function ProjectsSection() {
     <section
       id="projects"
       aria-labelledby="projects-heading"
-      className="reveal-on-scroll scroll-mt-24"
+      className="scroll-mt-24"
     >
       <div className="mx-auto w-full max-w-6xl px-4 py-20 sm:px-8">
         <SectionHeading id="projects-heading" title="Projects." />
@@ -29,9 +29,9 @@ export function ProjectsSection() {
           {featuredProjects.map((project) => (
             <article
               key={project.name}
-              className="rounded-xl border border-border bg-card p-6 sm:p-8"
+              className="stagger-item hover-lift rounded-xl border border-border bg-card p-6 sm:p-8"
             >
-              <p className="text-sm font-medium tracking-wide text-accent uppercase">
+              <p className="featured-badge text-sm font-medium tracking-wide text-accent uppercase">
                 Featured
               </p>
               <h3 className="mt-2 text-2xl font-semibold text-heading-muted sm:text-3xl">
@@ -50,7 +50,7 @@ export function ProjectsSection() {
           {moreProjects.map((project) => (
             <article
               key={project.name}
-              className="rounded-xl border border-border bg-card p-5"
+              className="stagger-item hover-lift rounded-xl border border-border bg-card p-5"
             >
               <h3 className="text-lg font-semibold text-heading-muted">
                 {project.name}

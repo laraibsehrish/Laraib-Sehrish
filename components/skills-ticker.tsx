@@ -5,7 +5,7 @@ export function SkillsTicker() {
 
   return (
     <div
-      className="overflow-hidden border-y border-border py-4"
+      className="ticker overflow-hidden border-y border-border py-4"
       aria-hidden="true"
     >
       <div className="ticker-track">

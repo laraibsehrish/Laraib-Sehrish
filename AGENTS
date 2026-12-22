@@ -1,0 +1,5 @@
+- Use Next.js App Router, strict TypeScript and Tailwind CSS.
+- Prefer Server Components; use Client Components only for interactivity.
+- Take facts only from my resume. Never invent projects, metrics, links or testimonials.
+- Keep all content in data/portfolio.ts.
+- Make it responsive and accessible (WCAG).

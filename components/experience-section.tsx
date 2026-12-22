@@ -6,15 +6,15 @@ export function ExperienceSection() {
     <section
       id="experience"
       aria-labelledby="experience-heading"
-      className="reveal-on-scroll scroll-mt-24"
+      className="scroll-mt-24"
     >
       <div className="mx-auto w-full max-w-6xl px-4 py-20 sm:px-8">
         <SectionHeading id="experience-heading" title="Experience." />
-        <ol className="space-y-12">
+        <ol className="timeline space-y-12">
           {experience.map((job) => (
             <li
               key={`${job.company}-${job.start}`}
-              className="grid gap-4 md:grid-cols-[11rem_1fr]"
+              className="stagger-item timeline-item grid gap-4 md:grid-cols-[11rem_1fr]"
             >
               <p className="text-sm font-medium text-accent">
                 <time dateTime={job.start}>{job.startLabel}</time>

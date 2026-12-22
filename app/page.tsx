@@ -4,6 +4,8 @@ import { EducationSection } from "@/components/education-section";
 import { ExperienceSection } from "@/components/experience-section";
 import { HeroSection } from "@/components/hero-section";
 import { ProjectsSection } from "@/components/projects-section";
+import { Reveal } from "@/components/reveal";
+import { ScrollProgress } from "@/components/scroll-progress";
 import { SiteHeader } from "@/components/site-header";
 import { SkillsSection } from "@/components/skills-section";
 import { SkillsTicker } from "@/components/skills-ticker";
@@ -16,6 +18,7 @@ export default function Home() {
       <a href="#main" className="skip-link">
         Skip to content
       </a>
+      <ScrollProgress />
       <SiteHeader />
       <main id="main">
         <script
@@ -24,18 +27,32 @@ export default function Home() {
         />
         <HeroSection />
         <SkillsTicker />
-        <AboutSection />
-        <SkillsSection />
-        <ExperienceSection />
-        <ProjectsSection />
-        <EducationSection />
-        <ContactSection />
+        <Reveal>
+          <AboutSection />
+        </Reveal>
+        <Reveal>
+          <SkillsSection />
+        </Reveal>
+        <Reveal>
+          <ExperienceSection />
+        </Reveal>
+        <Reveal>
+          <ProjectsSection />
+        </Reveal>
+        <Reveal>
+          <EducationSection />
+        </Reveal>
+        <Reveal>
+          <ContactSection />
+        </Reveal>
       </main>
-      <footer className="border-t border-border">
-        <div className="mx-auto flex w-full max-w-6xl justify-center px-4 py-8 text-sm text-muted sm:px-8">
-          <p>{site.name}</p>
-        </div>
-      </footer>
+      <Reveal>
+        <footer className="border-t border-border">
+          <div className="mx-auto flex w-full max-w-6xl justify-center px-4 py-8 text-sm text-muted sm:px-8">
+            <p>{site.name}</p>
+          </div>
+        </footer>
+      </Reveal>
     </>
   );
 }
